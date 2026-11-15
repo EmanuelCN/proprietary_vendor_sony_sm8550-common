@@ -1240,7 +1240,6 @@ PRODUCT_PACKAGES += \
     imsdaemon \
     init.qcom.class_core \
     init.qcom.sensors \
-    init.qti.kernel \
     init.qti.media \
     init.qti.qcv \
     init.qti.write \
@@ -1280,8 +1279,6 @@ PRODUCT_PACKAGES += \
     slim_daemon \
     sscrpcd \
     ssgtzd \
-    ssr_setup \
-    subsystem_ramdump \
     system_dlkm_modprobe \
     ta_qmi_service \
     tad \
