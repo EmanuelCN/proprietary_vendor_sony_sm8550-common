@@ -362,11 +362,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/sm8550-common/proprietary/vendor/firmware/egisap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/egisap.mbn \
     vendor/sony/sm8550-common/proprietary/vendor/firmware/tzsecuredata.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/tzsecuredata.mbn \
     vendor/sony/sm8550-common/proprietary/vendor/firmware/tzsuntory.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/tzsuntory.mbn \
-    vendor/sony/sm8550-common/proprietary/vendor/firmware/tztpm.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/tztpm.mbn \
-    vendor/sony/sm8550-common/proprietary/vendor/gpu/kbc/sequence_manifest.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/sequence_manifest.bin \
-    vendor/sony/sm8550-common/proprietary/vendor/gpu/kbc/unified_kbcs_32.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_kbcs_32.bin \
-    vendor/sony/sm8550-common/proprietary/vendor/gpu/kbc/unified_kbcs_64.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_kbcs_64.bin \
-    vendor/sony/sm8550-common/proprietary/vendor/gpu/kbc/unified_ksqs.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_ksqs.bin
+    vendor/sony/sm8550-common/proprietary/vendor/firmware/tztpm.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/tztpm.mbn
 
 PRODUCT_PACKAGES += \
     vendor.qti.diaghal-V1-ndk \
@@ -435,6 +431,7 @@ PRODUCT_PACKAGES += \
     libGPreqcancel_svc \
     libMiscTaWrapper \
     libOpenCL \
+    libOpenCL_adreno \
     libPeripheralStateUtils \
     libQSEEComAPI \
     libQTEEConnector_vendor \
@@ -457,6 +454,8 @@ PRODUCT_PACKAGES += \
     libTrustedUIVM \
     lib_bix_idd \
     libadm \
+    libadreno_app_profiles \
+    libadreno_compiler_cl \
     libadreno_utils \
     libadsp_default_listener \
     libadsprpc \
