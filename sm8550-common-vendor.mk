@@ -572,6 +572,7 @@ PRODUCT_PACKAGES += \
     libmemutils \
     libminkdescriptor \
     libminksocket_vendor \
+    libminksocket_vendor_pdx256 \
     libmiscta \
     libmm-hdcpmgr \
     libmmosal_vendor \
