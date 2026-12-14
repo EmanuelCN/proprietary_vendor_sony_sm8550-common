@@ -11035,6 +11035,34 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libtaautoload",
+    owner: "sony",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libtaautoload.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libminkdescriptor",
+                "libjsoncpp",
+                "libdmabufheap",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libtestutils",
     owner: "sony",
     strip: {
@@ -24282,23 +24310,18 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/ssgtzd",
             ],
             shared_libs: [
-                "libdmabufheap",
                 "libqcbor",
-                "libminksocket_vendor",
+                "libminksocket_vendor_pdx256",
                 "libminkdescriptor",
                 "liblog",
                 "libutils",
                 "libjsoncpp",
-                "libcrypto",
                 "libcutils",
-                "libQSEEComAPI",
-                "libcurl",
+                "libqrtr",
+                "libdsi_netctrl",
                 "libqmi_common_so",
                 "libqmi_csi",
                 "libqmi_cci",
-                "libdsi_netctrl",
-                "libqcc_sdk",
-                "libqrtr",
                 "libc++",
                 "libc",
                 "libm",

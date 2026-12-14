@@ -726,6 +726,7 @@ PRODUCT_PACKAGES += \
     libsysmon_cdsp_skel \
     libsystem_health_mon \
     libta \
+    libtaautoload \
     libtestutils \
     libthermal_engine \
     libthermalclient \
